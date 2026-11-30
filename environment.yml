@@ -13,6 +13,9 @@ dependencies:
 
   # Scientific stack
   - numpy
+  # Use OpenBLAS for numpy/scipy linear algebra. The MKL build (mkl 2026.x) crashes
+  # the kernel on Windows (0xc06d007f) in np.linalg, which kills every matplotlib plot.
+  - libblas=*=*openblas
   - pandas
   - scipy
   - xarray

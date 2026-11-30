@@ -115,6 +115,7 @@ Because croparray is installed in editable mode, you don't need to reinstall it 
 | `ModuleNotFoundError: No module named 'croparray'` | Activate the environment (`conda activate croparray_env`), or select the **Python (croparray_env)** kernel in your notebook. Then re-run step 5 from inside the cloned folder. |
 | `ModuleNotFoundError: No module named 'bigfish'` | Run `pip install big-fish`. The package is named `big-fish` on PyPI but imported as `bigfish`, so `pip install bigfish` will not work. |
 | Napari window doesn't open, or Qt / "platform plugin" errors | Check that Napari 0.6.x is installed (`python -c "import napari; print(napari.__version__)"`). On WSL, Napari requires Windows 11 (WSLg) for windows to appear. |
+| Jupyter kernel crashes whenever you make a plot (Windows) | numpy is using a broken MKL build. Close your notebooks, then run `conda install -n croparray_env -c conda-forge "libblas=*=*openblas"`. Test it with `python -c "import numpy as np; np.linalg.inv(np.eye(3)); print('OK')"`. |
 | Kernel missing in VS Code | Run step 6 with the environment activated, then reload VS Code. Make sure the VS Code **Python** and **Jupyter** extensions are installed. |
 
 ---
