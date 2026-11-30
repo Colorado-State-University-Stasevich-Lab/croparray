@@ -25,7 +25,7 @@ setup(
     long_description_content_type="text/markdown",
     license = "BSD 3-Clause License",
     keywords = "Single-molecule image processing",
-    url = "https://github.com/timstasevich/croparray",
+    url = "https://github.com/Colorado-State-University-Stasevich-Lab/croparray",
     package_dir = {'croparray':'croparray'},
     packages=find_packages(exclude=['docs','database','notebooks','__pycache__','.gitignore']),
     include_package_data=True,

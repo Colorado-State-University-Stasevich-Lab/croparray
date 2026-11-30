@@ -16,7 +16,7 @@ croparray is installed from this GitHub repository into its own conda environmen
 
 ### Quick start (for experienced conda users)
 ```bash
-git clone https://github.com/timstasevich/croparray.git
+git clone https://github.com/Colorado-State-University-Stasevich-Lab/croparray.git
 cd croparray
 conda env create -f environment.yml
 conda activate croparray_env
@@ -43,7 +43,7 @@ You need two programs installed:
 #### 1. Download (clone) the repository
 Go to the folder where you keep code and clone the repository:
 ```bash
-git clone https://github.com/timstasevich/croparray.git
+git clone https://github.com/Colorado-State-University-Stasevich-Lab/croparray.git
 cd croparray
 ```
 **Run all the remaining commands from inside this `croparray` folder.**
