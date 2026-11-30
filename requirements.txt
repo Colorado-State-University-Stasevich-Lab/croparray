@@ -8,7 +8,7 @@ scikit-image
 imageio
 tifffile
 trackpy
-bigfish
+big-fish
 tqdm
 matplotlib
 seaborn

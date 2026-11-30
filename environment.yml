@@ -22,7 +22,6 @@ dependencies:
   - imageio
   - tifffile
   - trackpy
-  - bigfish
   - tqdm
   - matplotlib
   - seaborn
@@ -37,3 +36,7 @@ dependencies:
   - pyqt
   - qtpy
   - pyqtgraph
+
+  # Not available from the conda channels; PyPI name is big-fish (imported as bigfish)
+  - pip:
+      - big-fish

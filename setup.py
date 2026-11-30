@@ -20,12 +20,12 @@ setup(
     version = __version__,
     author = "Tim Stasevich",
     author_email = "Tim.Stasevich@colostate.edu",
-    description = ("Python module for for creating and manipulating an array of crops (or regions of interest) from images obtained using single-molecule microscopy."),
+    description = ("Python module for creating and manipulating an array of crops (or regions of interest) from images obtained using single-molecule microscopy."),
     long_description=long_description,
     long_description_content_type="text/markdown",
     license = "BSD 3-Clause License",
     keywords = "Single-molecule image processing",
-    url = "https://github.com/Colorado-State-University-Stasevich-Lab/croparray",
+    url = "https://github.com/timstasevich/croparray",
     package_dir = {'croparray':'croparray'},
     packages=find_packages(exclude=['docs','database','notebooks','__pycache__','.gitignore']),
     include_package_data=True,
@@ -34,8 +34,8 @@ setup(
         "Development Status :: 2 - Pre-Alpha",
         "Topic :: Scientific/Engineering :: Bio-Informatics",
         "Topic :: Scientific/Engineering :: Image Processing",
-        "License :: OSI Approved :: MIT License",
-        "Programming Language :: Python :: 3.8"
+        "License :: OSI Approved :: BSD License",
+        "Programming Language :: Python :: 3.10"
     ],
-    python_requires='>=3.7'
+    python_requires='>=3.10'
     )
